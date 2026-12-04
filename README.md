@@ -81,8 +81,9 @@ it at, the path relative to the run's root. The keys:
 }
 ```
 
-- `reached`: how often each statement that is no decision, and each
-  method's entry, was reached; absent when not known.
+- `reached`: how often each statement of a measured method, and each
+  method's entry, was reached, by the test reaching it; absent when not
+  known.
 - `totals`: the paths taken of all possible, as [taken, possible]:
   `alone`, `combined`, and, with groups, each group's own under
   `groups`, eg `"groups": {"code": {"alone": [481, 567]}}`.

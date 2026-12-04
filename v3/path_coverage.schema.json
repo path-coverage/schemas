@@ -55,7 +55,7 @@
       "additionalProperties": { "$ref": "#/$defs/takenPaths" }
     },
     "reached": {
-      "description": "How often each statement that is no decision, and each method's entry, was reached; absent when not known, eg in a report the post reporter sent.",
+      "description": "How often each statement of a measured method, and each method's entry, was reached, by the test reaching it; absent when not known, eg in a report the post reporter sent.",
       "type": "object",
       "propertyNames": { "$ref": "#/$defs/decisionName" },
       "additionalProperties": { "$ref": "#/$defs/tally" }
