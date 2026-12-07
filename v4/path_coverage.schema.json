@@ -12,10 +12,10 @@
       "const": "https://path-coverage.github.io/schemas/v4/path_coverage.schema.json"
     },
     "files": {
-      "description": "Each file the run covered, relative to the run's root, in path order, whether or not the run imported it, so a reader can find the files without knowing how the run chose them.",
-      "type": "array",
-      "uniqueItems": true,
-      "items": { "type": "string", "minLength": 1 }
+      "description": "Each file the run covered, relative to the run's root, in path order, whether or not the run imported it, with the hex sha256 of its text's UTF-8 bytes, so a reader can find the files without knowing how the run chose them, and can tell whether a file it reads is the one the run measured.",
+      "type": "object",
+      "propertyNames": { "minLength": 1 },
+      "additionalProperties": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
     },
     "tests": {
       "description": "Each test the run's tallies name, under its key, with its id, eg a pytest node id; (no test) is the id of what ran outside every test, eg a module's import.",

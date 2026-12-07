@@ -1,14 +1,14 @@
 {
   "$schema": "https://path-coverage.github.io/schemas/v4/path_coverage.schema.json",
-  "files": [
-    "source/archive.py",
-    "source/fare.py",
-    "source/fee.py",
-    "source/group.py",
-    "source/kata.py",
-    "source/shop.py",
-    "source/team.py"
-  ],
+  "files": {
+    "source/archive.py": "f604750a0d47a48fbbefcc7982255035dcd7375fdf285e0b54c5bfc2ddf1bc7d",
+    "source/fare.py": "8d69fc8a121be1a8785305f2ea4b0c1d54b2cb22b70706b0f428d6b6e4018df8",
+    "source/fee.py": "e26a6874d51d5e28e718dcfdec5ba33963830c593aa6b6fc77ae8f596a2c582b",
+    "source/group.py": "496e9e33c491f53f0d13092466ef8d39ef7547b75f5732b1e0d36b306673ad87",
+    "source/kata.py": "26e17cc8049d8afe4fd59fdde137f06dabe0a33f8ecb51f325465838da9001b0",
+    "source/shop.py": "2ab21c449289b2f9f7bd11e7448235e8f635442a117e76a04c90974502fc79fe",
+    "source/team.py": "ec6dd4d58910cb1734fe3ee961dce21e4287113621d936211858dee3406256e7"
+  },
   "decisions": {
     "source/archive.py:7:26": [
       {
