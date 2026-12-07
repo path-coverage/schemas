@@ -7,5 +7,6 @@ COPY validate.py /schemas/
 COPY v1 /schemas/v1
 COPY v2 /schemas/v2
 COPY v3 /schemas/v3
+COPY v4 /schemas/v4
 
 ENTRYPOINT ["python", "/schemas/validate.py"]

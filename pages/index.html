@@ -13,6 +13,15 @@
 <h1>path-coverage schemas</h1>
 <p>The JSON Schemas (draft 2020-12) of the two files every language's path
 coverage tool writes at the end of a run.</p>
+<h2>v4</h2>
+<p>As v3, with every covered file listed under <code>files</code>, so the
+source report can be written by a tool run after the run.</p>
+<ul>
+  <li><a href="v4/path_coverage.schema.json"><code>path_coverage.schema.json</code></a>:
+    the counts, each a tally by test, for AIs and other tools.</li>
+  <li><a href="v4/path_coverage.source.schema.json"><code>path_coverage.source.schema.json</code></a>:
+    what drawing each file's code needs.</li>
+</ul>
 <h2>v3</h2>
 <ul>
   <li><a href="v3/path_coverage.schema.json"><code>path_coverage.schema.json</code></a>:

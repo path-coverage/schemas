@@ -126,7 +126,9 @@ holding its two schemas and its own samples. The image holds every
 version, so a run naming an older one still validates against it. v2
 names what v1 called `cards` as `flows`. v3 makes each count of what a
 run did a tally by test, `{test key: n}`, where v2 has a bare count, and
-names each key's test under `tests`.
+names each key's test under `tests`. v4 lists every covered file under
+`files`, so a tool run after the run, eg one writing the source report,
+finds the files from the run itself rather than from its globs.
 
 ## Testing
 
